@@ -80,6 +80,10 @@
 
 <!-- Rewritten automatically by .github/workflows/recent-repos.yml -->
 <!-- RECENT-REPOS:START -->
+- [spotter_assesment_Sanjai](https://github.com/mrlucifer006/spotter_assesment_Sanjai) - no description
+- [digital-checkpoint-mern](https://github.com/mrlucifer006/digital-checkpoint-mern) - no description
+- [consensus-code-repair](https://github.com/mrlucifer006/consensus-code-repair) - no description
+- [trivora_hackthon_TRIV122](https://github.com/mrlucifer006/trivora_hackthon_TRIV122) - no description
 <!-- RECENT-REPOS:END -->
 
 ## 🎲 Current Quests
