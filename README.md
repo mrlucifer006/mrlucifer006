@@ -12,6 +12,15 @@
 
 ---
 
+## 🏰 Dungeon of Commits (Contributions)
+
+<!-- Generated daily by scripts/dungeon.py via .github/workflows/snake.yml into the "output" branch. -->
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/mrlucifer006/mrlucifer006/output/dungeon.svg" alt="My GitHub contributions as a dungeon map with level, streaks and achievements" />
+</p>
+
+> *Every day is a room. The more I commit, the rarer the spawn. The hero clears a full year on every run.*
+
 ## 🧭 Traveler's Profile
 
 | | |
@@ -44,20 +53,12 @@
 ## 🌀 Spiral Abyss (GitHub Stats)
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mrlucifer006&show_icons=true&theme=radical&hide_border=true" alt="Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrlucifer006&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mrlucifer006&show_icons=true&bg_color=10142b&title_color=f7c948&icon_color=4cc9f0&text_color=c9d1f5&hide_border=true" alt="Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrlucifer006&layout=compact&bg_color=10142b&title_color=f7c948&icon_color=4cc9f0&text_color=c9d1f5&hide_border=true" alt="Top languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mrlucifer006&theme=radical&hide_border=true" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=mrlucifer006&background=10142B&ring=F7C948&fire=FF6B4A&currStreakLabel=F7C948&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1F5&dates=8B95C9&stroke=2D3566&hide_border=true" alt="Streak" />
 </p>
-
-## 🏅 Achievements
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=mrlucifer006&theme=onedark&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-## 📜 Domain Run Log (Contribution Activity)
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mrlucifer006&theme=redical&hide_border=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 ## 🐍 Slime Hunt (Contribution Snake)
 
@@ -70,10 +71,9 @@
 
 ## 🗺 Teyvat Map (Featured Projects)
 
-<!-- Replace the repo names with your real ones. -->
 <p>
-  <a href="https://github.com/mrlucifer006/YOUR_REPO_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mrlucifer006&repo=YOUR_REPO_1&theme=radical&hide_border=true" alt="Repo 1" /></a>
-  <a href="https://github.com/mrlucifer006/YOUR_REPO_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mrlucifer006&repo=YOUR_REPO_2&theme=radical&hide_border=true" alt="Repo 2" /></a>
+  <a href="https://github.com/mrlucifer006/digital-checkpoint-mern"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mrlucifer006&repo=digital-checkpoint-mern&bg_color=10142b&title_color=f7c948&icon_color=4cc9f0&text_color=c9d1f5&hide_border=true" alt="digital-checkpoint-mern" /></a>
+  <a href="https://github.com/mrlucifer006/consensus-code-repair"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mrlucifer006&repo=consensus-code-repair&bg_color=10142b&title_color=f7c948&icon_color=4cc9f0&text_color=c9d1f5&hide_border=true" alt="consensus-code-repair" /></a>
 </p>
 
 ## 📖 Quest Log (Recently Active Repos)
@@ -97,7 +97,6 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/mrlucifer006)
 [![Gmail](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sanjaims103@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
 
 <div align="center">
 
