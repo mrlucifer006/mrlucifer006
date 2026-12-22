@@ -15,8 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Render dungeon panel
-        run: python3 scripts/dungeon.py "$GITHUB_REPOSITORY_OWNER" dist/dungeon.svg
+      - name: Render dungeon and hero panels
+        run: python3 scripts/dungeon.py "$GITHUB_REPOSITORY_OWNER" dist/dungeon.svg dist/hero.svg
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

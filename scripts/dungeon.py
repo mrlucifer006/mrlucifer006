@@ -1,6 +1,7 @@
-"""Render a GitHub contribution calendar as an animated dungeon-crawler SVG.
+"""Render a GitHub contribution calendar as an animated dungeon-crawler SVG,
+plus a matching player HUD (hero.svg) that shares the same level and XP.
 
-Usage: python scripts/dungeon.py <github-user> <output.svg>
+Usage: python scripts/dungeon.py <github-user> <dungeon.svg> [<hero.svg>]
 
 Standard library only. Exits non-zero, writing nothing, if the calendar cannot
 be read, so a GitHub markup change never replaces a good panel with a bad one.
@@ -11,8 +12,13 @@ import re
 import sys
 import urllib.request
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 W, H = 860, 452
+HERO_H = 190
+PLAYER = "SANJAI M S"
+PROFILE = [("ACTIVE CLASS", "R&D/NPD Intern @ Saveon-KR"),
+           ("GUILDS", "SDC Pres '26 · Ex-GameDev Pres '25")]
 CELL, GX, GY = 15, 34, 128  # tile pitch and map origin
 LOOP = 45  # seconds for one full dungeon run
 
@@ -176,6 +182,40 @@ def render(user, days):
         *hud, *months, *tiles, *mobs, hero, *legend, *boxes, "</svg>\n"])
 
 
+def render_hero(user, s):
+    """Player HUD in the dungeon panel's palette, fed by the same stats()."""
+    xp = (s["total"] - s["floor"]) / (s["next"] - s["floor"])
+    body = [
+        f'<rect x=".75" y=".75" width="{W - 1.5}" height="{HERO_H - 1.5}" rx="14" fill="#10142b" '
+        'stroke="#2d3566" stroke-width="1.5"/>',
+        # Portrait frame with the same 8x8 hero sprite that walks the dungeon.
+        '<rect x="24.75" y="24.75" width="140.5" height="140.5" rx="10" fill="#141935" '
+        'stroke="#f7c948" stroke-width="1.5"/>',
+        '<g id="idle"><use href="#shero" x="47" y="43" width="96" height="96"/></g>',
+        text(188, 50, PLAYER, 28, "#f7c948", weight=700),
+        text(836, 48, f"@{user}", 13, "#8b95c9", "end"),
+        '<rect x="188" y="66" width="74" height="26" rx="6" fill="#f7c948"/>',
+        text(225, 84, f'LV {s["level"]}', 15, "#10142b", "middle", 700),
+        '<rect x="274" y="73" width="562" height="12" rx="6" fill="#262d55"/>',
+        f'<rect x="274" y="73" width="{max(12, 562 * xp):.0f}" height="12" rx="6" fill="#4cc9f0"/>',
+        text(274, 104, f'{s["total"]} XP', 13, "#ffffff", weight=700),
+        text(836, 104, f'{s["next"] - s["total"]} XP to level {s["level"] + 1}', 13, "#c9d1f5", "end"),
+    ]
+    for i, (label, value) in enumerate(PROFILE):
+        x = 188 + i * 328
+        body += [f'<rect x="{x}" y="116" width="320" height="50" rx="8" fill="#1a2040"/>',
+                 text(x + 14, 135, label, 12, "#8b95c9"),
+                 text(x + 14, 155, escape(value), 14, "#ffffff", weight=700)]
+    label = escape(f'{PLAYER}, level {s["level"]} with {s["total"]} XP. '
+                   + ". ".join(f"{k.capitalize()}: {v}" for k, v in PROFILE), {'"': "&quot;"})
+    return "".join([
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {HERO_H}" width="{W}" height="{HERO_H}" '
+        f'role="img" aria-label="{label}" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">',
+        "<style>@keyframes bob{50%{transform:translateY(-4px)}}#idle{animation:bob 1.6s steps(2) infinite}"
+        "@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>",
+        "<defs>", symbol("hero", SPRITES["hero"]), "</defs>", *body, "</svg>\n"])
+
+
 def main():
     user, out = sys.argv[1], Path(sys.argv[2])
     req = urllib.request.Request(f"https://github.com/users/{user}/contributions",
@@ -184,6 +224,8 @@ def main():
         days = parse(r.read().decode("utf-8"))
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(render(user, days), encoding="utf-8")
+    if len(sys.argv) > 3:
+        Path(sys.argv[3]).write_text(render_hero(user, stats(days)), encoding="utf-8")
     print(stats(days))
 
 

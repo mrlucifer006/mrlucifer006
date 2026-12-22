@@ -17,9 +17,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OWNER: ${{ github.repository_owner }}
+          # Coursework and assessments stay out of the quest log.
+          EXCLUDE: spotter_assesment_Sanjai AIML-Assigment WT_project Notion_challenge Naveen_notion_challenge
         run: |
-          list=$(gh api "users/$OWNER/repos?sort=pushed&per_page=30&type=owner" \
-            --jq '[.[] | select(.name != env.OWNER and (.fork or .archived | not))][:4][]
+          list=$(gh api "users/$OWNER/repos?sort=pushed&per_page=100&type=owner" \
+            --jq '(env.EXCLUDE | split(" ")) as $skip
+              | [.[] | select(.name != env.OWNER and (.fork or .archived | not)
+                              and (.name | IN($skip[]) | not))][:4][]
               | "- [\(.name)](\(.html_url))" + (if (.description // "") == "" then "" else ": " + .description end)')
           python3 - "$list" <<'PY'
           import re, sys
