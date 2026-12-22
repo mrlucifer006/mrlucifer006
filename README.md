@@ -11,8 +11,8 @@ President, Software Development Club (2026) · Former President, Game Developmen
 | Rank | Project | What it does | Built with |
 |---|---|---|---|
 | `[S-RANK]` | **[consensus-code-repair](https://github.com/mrlucifer006/consensus-code-repair)** <img src="https://img.shields.io/github/stars/mrlucifer006/consensus-code-repair?style=flat&label=%E2%98%85&color=f7c948" alt="Star count" /> | Static scanner for Python, JS/TS, Dart, Java and C/C++, with an AI-agent skill for debating and applying fixes | Rust |
-| `[MAIN QUEST]` | **[resume-builder](https://github.com/mrlucifer006/resume-builder)** | Local web app that builds LaTeX resumes, tailors them to job descriptions and estimates ATS match | Python, LaTeX, LLMs |
-| `[MAIN QUEST]` | **[digital-checkpoint-mern](https://github.com/mrlucifer006/digital-checkpoint-mern)** | Forest checkpoint app: QR visitor passes, officer approval and exit, atomic status changes | React, Express, MongoDB |
+| `[MAIN QUEST]` | **[resume-builder](https://github.com/mrlucifer006/resume-builder)** | Local web app that builds LaTeX resumes, tailors them to job descriptions and estimates ATS match | Python, LaTeX, LLMs |
+| `[MAIN QUEST]` | **[digital-checkpoint-mern](https://github.com/mrlucifer006/digital-checkpoint-mern)** | Forest checkpoint app: QR visitor passes, officer approval and exit, atomic status changes | React, Express, MongoDB |
 | `[RAID]` | **[SIH-2026](https://github.com/mrlucifer006/SIH-2026)** | 2D path-planning simulator for unstructured Indian roads: occupancy grids, A* and pure pursuit | Python, PyTorch |
 | `[RAID]` | **[quiet-scan](https://github.com/mrlucifer006/quiet-scan)** | Classifies microphone audio with YAMNet and takes a webcam photo on matching sounds | Python, TensorFlow, Flask |
 | `[RAID]` | **[Automated-billing-software-backend](https://github.com/mrlucifer006/Automated-billing-software-backend)** | Menu-driven billing CLI with admin, employee and customer roles | Python, pandas |
