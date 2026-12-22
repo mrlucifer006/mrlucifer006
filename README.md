@@ -1,107 +1,48 @@
-<div align="center">
+# Sanjai M S
 
-<!-- Animated typing header, styled like in-game dialogue -->
-<a href="https://github.com/mrlucifer006">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7C948&center=true&vCenter=true&width=600&lines=Welcome%2C+Traveler+%E2%9C%A8;Paimon%3A+%22Emergency+Food%21+...+I+mean+Developer%21%22;Adventure+Rank+60+Full-Stack+Dev;Wielding+MERN+%2B+Flutter+across+Teyvat" alt="Typing SVG" />
-</a>
+**Software Developer Intern (R&D/NPD) at Saveon-KR System** and 3rd-year Computer Science student at KPRIET, Coimbatore (Class of 2028).
+I build developer tools, applied AI, and full-stack apps, mostly in Python, Rust, and JavaScript.
+On campus, I'm on the technical team of the Software Development Club and the branding team of the Prototype Club.
 
-![Profile views](https://komarev.com/ghpvc/?username=mrlucifer006&label=Traveler+visits&color=f7c948&style=flat)
-[![Followers](https://img.shields.io/github/followers/mrlucifer006?style=social)](https://github.com/mrlucifer006?tab=followers)
+**[Portfolio](https://biosite-fb703.web.app/)** · **[LinkedIn](https://www.linkedin.com/in/sanjai-ms-9572282aa/)** · **[Email](mailto:sanjaims103@gmail.com)**
 
-</div>
+## Featured projects
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| **[consensus-code-repair](https://github.com/mrlucifer006/consensus-code-repair)** <img src="https://img.shields.io/github/stars/mrlucifer006/consensus-code-repair?style=flat&label=%E2%98%85&color=f7c948" alt="Star count" /> | Audits codebases in six language ecosystems for security and logic bugs, then has competing AI agents debate each fix, with rollback if tests fail | Rust |
+| **[resume-builder](https://github.com/mrlucifer006/resume-builder)** | Local-first app that tailors a LaTeX resume to a job description, scores it for ATS, and never invents experience | Python, LaTeX, LLMs |
+| **[digital-checkpoint-mern](https://github.com/mrlucifer006/digital-checkpoint-mern)** | QR passes for forest checkpoints: officers approve entry, log exits, and see live counts, safe under concurrent updates | React, Express, MongoDB |
+| **[quiet-scan](https://github.com/mrlucifer006/quiet-scan)** | Listens for chosen sounds, such as breaking glass, and triggers camera capture when it hears one | Python, TensorFlow, Docker |
+| **[SIH-2026](https://github.com/mrlucifer006/SIH-2026)** | Simulates self-driving on chaotic Indian roads: predicts traffic, replans with A*, and steers every 100 ms | Python, PyTorch, CUDA |
+| **[Automated-billing-software-backend](https://github.com/mrlucifer006/Automated-billing-software-backend)** | Command-line billing with admin, employee, and customer roles, plus automatic tax and discounts | Python, pandas |
 
-## 🏰 Dungeon of Commits (Contributions)
+## Tech stack
 
-<!-- Generated daily by scripts/dungeon.py via .github/workflows/snake.yml into the "output" branch. -->
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/mrlucifer006/mrlucifer006/output/dungeon.svg" alt="My GitHub contributions as a dungeon map with level, streaks and achievements" />
-</p>
+<img src="https://skillicons.dev/icons?i=py,rust,java,js,ts,react,nodejs,express,mongodb,tailwind,flutter,dart,firebase,docker,git,github,figma&perline=9" alt="Python, Rust, Java, JavaScript, TypeScript, React, Node.js, Express, MongoDB, Tailwind CSS, Flutter, Dart, Firebase, Docker, Git, GitHub, Figma" />
 
-> *Every day is a room. The more I commit, the rarer the spawn. The hero clears a full year on every run.*
+## Dungeon of Commits
 
-## 🧭 Traveler's Profile
+My last 12 months on GitHub, as a dungeon crawl. Busier days spawn tougher monsters.
 
-| | |
-|---|---|
-| 🎮 **Name** | Sanjai (`mrlucifer006`) |
-| ⭐ **Adventure Rank** | AR 60: always grinding commits |
-| ⚡ **Vision** | Electro (fast builds, chaotic energy) |
-| 🌿 **Secondary Element** | Dendro (growing new projects every sprint) |
-| 🗺 **Main Region** | Teyvat of MERN, with Flutter side-quests |
-| 🍳 **Serenitea Pot** | Side projects cooking at all times |
-| 💬 **Paimon says** | "You can't ship without a code review!" |
+<!-- Generated daily by scripts/dungeon.py via .github/workflows/dungeon.yml into the "output" branch. -->
+<img width="100%" src="https://raw.githubusercontent.com/mrlucifer006/mrlucifer006/output/dungeon.svg" alt="My GitHub contributions as a dungeon map with level, streaks and achievements" />
 
-## ⚔️ Character Build (Tech Stack)
-
-> *Talents leveled to 10. Artifacts equipped. Ready for the Abyss.*
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,tailwind,flutter,dart,firebase,git,github,vscode,figma&perline=14" alt="Skills" />
-</p>
-
-| Slot | Equipped |
-|---|---|
-| 🗡 **Weapon** | JavaScript / TypeScript, Dart |
-| 🌸 **Flower of Life** | React and Tailwind (frontend HP) |
-| 🪶 **Plume of Death** | Node.js and Express (backend ATK) |
-| ⏳ **Sands of Eon** | MongoDB and Firebase (data recharge) |
-| 🏆 **Goblet of Eonothem** | Git and GitHub (workflow bonus) |
-| 👑 **Circlet of Logos** | Flutter (crit rate for mobile) |
-
-## 🌀 Spiral Abyss (GitHub Stats)
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mrlucifer006&show_icons=true&bg_color=10142b&title_color=f7c948&icon_color=4cc9f0&text_color=c9d1f5&hide_border=true" alt="Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrlucifer006&layout=compact&bg_color=10142b&title_color=f7c948&icon_color=4cc9f0&text_color=c9d1f5&hide_border=true" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mrlucifer006&background=10142B&ring=F7C948&fire=FF6B4A&currStreakLabel=F7C948&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1F5&dates=8B95C9&stroke=2D3566&hide_border=true" alt="Streak" />
-</p>
-
-## 🐍 Slime Hunt (Contribution Snake)
-
-<!-- Generated daily by .github/workflows/snake.yml into the "output" branch. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrlucifer006/mrlucifer006/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrlucifer006/mrlucifer006/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/mrlucifer006/mrlucifer006/output/github-snake.svg" />
-</picture>
-
-## 🗺 Teyvat Map (Featured Projects)
-
-<p>
-  <a href="https://github.com/mrlucifer006/digital-checkpoint-mern"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mrlucifer006&repo=digital-checkpoint-mern&bg_color=10142b&title_color=f7c948&icon_color=4cc9f0&text_color=c9d1f5&hide_border=true" alt="digital-checkpoint-mern" /></a>
-  <a href="https://github.com/mrlucifer006/consensus-code-repair"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mrlucifer006&repo=consensus-code-repair&bg_color=10142b&title_color=f7c948&icon_color=4cc9f0&text_color=c9d1f5&hide_border=true" alt="consensus-code-repair" /></a>
-</p>
-
-## 📖 Quest Log (Recently Active Repos)
+<details>
+<summary>Recently active repos</summary>
 
 <!-- Rewritten automatically by .github/workflows/recent-repos.yml -->
 <!-- RECENT-REPOS:START -->
-- [spotter_assesment_Sanjai](https://github.com/mrlucifer006/spotter_assesment_Sanjai) - no description
-- [digital-checkpoint-mern](https://github.com/mrlucifer006/digital-checkpoint-mern) - no description
-- [consensus-code-repair](https://github.com/mrlucifer006/consensus-code-repair) - no description
-- [trivora_hackthon_TRIV122](https://github.com/mrlucifer006/trivora_hackthon_TRIV122) - no description
+- [spotter_assesment_Sanjai](https://github.com/mrlucifer006/spotter_assesment_Sanjai)
+- [digital-checkpoint-mern](https://github.com/mrlucifer006/digital-checkpoint-mern)
+- [consensus-code-repair](https://github.com/mrlucifer006/consensus-code-repair)
+- [trivora_hackthon_TRIV122](https://github.com/mrlucifer006/trivora_hackthon_TRIV122)
 <!-- RECENT-REPOS:END -->
 
-## 🎲 Current Quests
+</details>
 
-- [x] Ship the Digital Checkpoint MERN rebuild
-- [ ] Finish the SaveOn Flutter app
-- [ ] Learn system design (Archon Quest, Act III)
-- [ ] Reach 100% exploration in open source
+## Connect
 
-## 🤝 Party Invite (Connect)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/mrlucifer006)
-[![Gmail](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sanjaims103@gmail.com)
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote" />
-
-*Fan project. Genshin Impact is a trademark of HoYoverse / COGNOSPHERE. Not affiliated.*
-
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-10142B?logo=firebase&logoColor=F7C948)](https://biosite-fb703.web.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/sanjai-ms-9572282aa/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sanjaims103@gmail.com)

@@ -18,8 +18,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OWNER: ${{ github.repository_owner }}
         run: |
-          list=$(gh api "users/$OWNER/repos?sort=pushed&per_page=5&type=owner" \
-            --jq '.[] | select(.name != env.OWNER) | "- [\(.name)](\(.html_url)) - \(.description // "no description")"')
+          list=$(gh api "users/$OWNER/repos?sort=pushed&per_page=30&type=owner" \
+            --jq '[.[] | select(.name != env.OWNER and (.fork or .archived | not))][:4][]
+              | "- [\(.name)](\(.html_url))" + (if (.description // "") == "" then "" else ": " + .description end)')
           python3 - "$list" <<'PY'
           import re, sys
           body = sys.argv[1]

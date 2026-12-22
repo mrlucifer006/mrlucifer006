@@ -1,4 +1,4 @@
-name: Generate contribution game
+name: Generate contribution dungeon
 
 on:
   schedule:
@@ -15,12 +15,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg?color_snake=#7a3f9e&color_dots=#ebedf0,#9fe3c8,#8f8be0,#b06fd6,#e0694c
-            dist/github-snake-dark.svg?color_snake=#f7c948&color_dots=#1a2040,#1f4a4a,#3b3a86,#7a3f9e,#a8452f
       - name: Render dungeon panel
         run: python3 scripts/dungeon.py "$GITHUB_REPOSITORY_OWNER" dist/dungeon.svg
       - uses: crazy-max/ghaction-github-pages@v4

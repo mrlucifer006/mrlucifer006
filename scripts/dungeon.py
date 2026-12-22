@@ -70,6 +70,10 @@ def stats(days):
             "floor": level ** 2, "next": (level + 1) ** 2}
 
 
+def plural(n, noun):
+    return f"{n} {noun}" if n == 1 else f"{n} {noun}s"
+
+
 def text(x, y, s, size=13, fill="#c9d1f5", anchor="start", weight=400):
     return (f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" '
             f'text-anchor="{anchor}" font-weight="{weight}">{s}</text>')
@@ -137,7 +141,7 @@ def render(user, days):
         x += 118
     legend.append(text(836, 258, "more commits, rarer spawn", 13, "#8b95c9", "end"))
 
-    cards = [("Current combo", f'{s["current"]} days'), ("Longest combo", f'{s["longest"]} days'),
+    cards = [("Current combo", plural(s["current"], "day")), ("Longest combo", plural(s["longest"], "day")),
              ("Rooms cleared", f'{s["active"]} / {len(days)}'), ("Best single day", f'{s["best"]} XP')]
     boxes = []
     for i, (label, value) in enumerate(cards):
@@ -161,8 +165,8 @@ def render(user, days):
                   f'<rect x="{x + 14}" y="409" width="{84 * min(have / need, 1):.0f}" height="8" rx="4" fill="{color}"/>',
                   text(x + 180, 418, "UNLOCKED" if done else f"{have}/{need}", 13, color, "end", 700)]
 
-    label = (f'{user} contribution dungeon: level {s["level"]}, {s["total"]} contributions in the last year, '
-             f'current streak {s["current"]} days, longest streak {s["longest"]} days')
+    label = (f'{user} contribution dungeon: level {s["level"]}, {plural(s["total"], "contribution")} in the last year, '
+             f'current streak {plural(s["current"], "day")}, longest streak {plural(s["longest"], "day")}')
     return "".join([
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
         f'aria-label="{label}" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">',
