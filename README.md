@@ -2,7 +2,7 @@
 
 **Software Developer Intern (R&D/NPD) at Saveon-KR System** and 3rd-year Computer Science student at KPRIET, Coimbatore (Class of 2028).
 I build developer tools, applied AI, and full-stack apps, mostly in Python, Rust, and JavaScript.
-On campus, I'm on the technical team of the Software Development Club and the branding team of the Prototype Club.
+On campus, I'm President of the Software Development Club (2026). Before that, I was President of the Game Development Club (2025) and on the branding teams of the Software Development Club (2025) and Prototype Club (2024).
 
 **[Portfolio](https://biosite-fb703.web.app/)** · **[LinkedIn](https://www.linkedin.com/in/sanjai-ms-9572282aa/)** · **[Email](mailto:sanjaims103@gmail.com)**
 
