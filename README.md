@@ -36,9 +36,9 @@ My last 12 months on GitHub. Busier days spawn tougher monsters.
 
 <!-- Rewritten automatically by .github/workflows/recent-repos.yml -->
 <!-- RECENT-REPOS:START -->
-- [wooble](https://github.com/mrlucifer006/wooble): AuraHR: HR portal prototype for leave, attendance, reviews and a rule-based helpdesk (React + FastAPI)
-- [Kone-Project](https://github.com/mrlucifer006/Kone-Project): Simulated elevator rope health monitoring: image inspection, ESP32 telemetry and remaining-life estimates
+- [internship](https://github.com/mrlucifer006/internship): Visitor and logistics management: Flask + Supabase app, PHP and servlet versions, Android WebView client
 - [legacycodereuse](https://github.com/mrlucifer006/legacycodereuse): Ten console apps in C, C++, Java and Python for debugging practice, two with documented planted bugs
+- [Kone-Project](https://github.com/mrlucifer006/Kone-Project): Simulated elevator rope health monitoring: image inspection, ESP32 telemetry and remaining-life estimates
 - [message_based_chatbot](https://github.com/mrlucifer006/message_based_chatbot): WhatsApp chatbot that answers text, images and audio with local Ollama models, plus a Flask dashboard
 <!-- RECENT-REPOS:END -->
 
